@@ -1,0 +1,1123 @@
+{
+ "schema": 2,
+ "modelName": "xiaoman-black-dress",
+ "version": "1.0.0",
+ "headPivot": [
+  432.68,
+  186.2
+ ],
+ "neckPivot": [
+  432.68,
+  207.8
+ ],
+ "eyeLCenter": [
+  459.68,
+  140.3
+ ],
+ "eyeRCenter": [
+  404.33,
+  140.3
+ ],
+ "mouthCenter": [
+  432.68,
+  171.35
+ ],
+ "bust": {
+  "left": [
+   459.68,
+   298.25
+  ],
+  "right": [
+   405.68,
+   298.25
+  ],
+  "radius": [
+   34,
+   36
+  ],
+  "amount": 0.5
+ },
+ "hairHang": 0.85,
+ "headRange": {
+  "x": 0.92,
+  "y": 0.9,
+  "z": 0.85
+ },
+ "faceTurn": {
+  "chinHeight": 0.875,
+  "hairModel": "analytic"
+ },
+ "jawMesh": {
+  "dropPx": 7,
+  "pivotY": 167.3,
+  "width": 72,
+  "bottomY": 191.6
+ },
+ "mouth": {
+  "hingeV": 0.24,
+  "openGain": 0.95,
+  "formGain": 1,
+  "roundGain": 0.95,
+  "pxScale": 0.8
+ },
+ "physics": {
+  "fps": 60,
+  "chains": [
+   {
+    "id": "hair_front",
+    "nodes": [
+     {
+      "length": 0.8,
+      "reaction": 0.95,
+      "damping": 6.4,
+      "stiffness": 52,
+      "scale": 1
+     }
+    ],
+    "angle": [
+     {
+      "param": "ParamAngleZ",
+      "weight": 0.48960000000000004
+     },
+     {
+      "param": "ParamBodyAngleZ",
+      "weight": 0.1904
+     },
+     {
+      "signal": "gravityX",
+      "weight": 0.48960000000000004
+     },
+     {
+      "signal": "breeze1",
+      "weight": 0.75
+     }
+    ],
+    "move": [
+     {
+      "param": "ParamAngleX",
+      "weight": -6.936000000000001
+     },
+     {
+      "param": "ParamAngleZ",
+      "weight": -10.200000000000001
+     },
+     {
+      "param": "ParamBodyAngleZ",
+      "weight": -5.2223999999999995
+     },
+     {
+      "param": "ParamBodyPosX",
+      "weight": -6.375,
+      "clamp": 8
+     },
+     {
+      "signal": "shakeX",
+      "weight": -11.9
+     }
+    ],
+    "springs": "user",
+    "stiffness": 1,
+    "damping": 0.95,
+    "intensity": "none",
+    "tuning": "hair",
+    "outputs": [
+     {
+      "param": "ParamHairFront",
+      "node": 0
+     }
+    ]
+   },
+   {
+    "id": "hair_side",
+    "nodes": [
+     {
+      "length": 0.95,
+      "reaction": 1,
+      "damping": 5.5,
+      "stiffness": 46,
+      "scale": 0.85
+     },
+     {
+      "length": 1.25,
+      "reaction": 1.15,
+      "damping": 4.4,
+      "stiffness": 36,
+      "scale": 1.15
+     }
+    ],
+    "angle": [
+     {
+      "param": "ParamAngleZ",
+      "weight": 0.72
+     },
+     {
+      "param": "ParamBodyAngleZ",
+      "weight": 0.27999999999999997
+     },
+     {
+      "signal": "gravityX",
+      "weight": 0.72
+     },
+     {
+      "signal": "breeze1",
+      "weight": 1
+     }
+    ],
+    "move": [
+     {
+      "param": "ParamAngleX",
+      "weight": -9.384
+     },
+     {
+      "param": "ParamAngleZ",
+      "weight": -13.799999999999999
+     },
+     {
+      "param": "ParamBodyAngleZ",
+      "weight": -7.0656
+     },
+     {
+      "param": "ParamBodyPosX",
+      "weight": -8.625,
+      "clamp": 8
+     },
+     {
+      "signal": "shakeX",
+      "weight": -16.099999999999998
+     }
+    ],
+    "springs": "user",
+    "stiffness": 0.94,
+    "damping": 0.94,
+    "intensity": "none",
+    "tuning": "hair",
+    "outputs": [
+     {
+      "param": "ParamHairSide1",
+      "node": 0
+     },
+     {
+      "param": "ParamHairSide2",
+      "node": 1
+     }
+    ]
+   },
+   {
+    "id": "hair_back",
+    "nodes": [
+     {
+      "length": 1.15,
+      "reaction": 0.92,
+      "damping": 5,
+      "stiffness": 38,
+      "scale": 0.85
+     },
+     {
+      "length": 1.45,
+      "reaction": 1.1,
+      "damping": 4,
+      "stiffness": 30,
+      "scale": 1.15
+     }
+    ],
+    "angle": [
+     {
+      "param": "ParamAngleZ",
+      "weight": 0.6624000000000001
+     },
+     {
+      "param": "ParamBodyAngleZ",
+      "weight": 0.2576
+     },
+     {
+      "signal": "gravityX",
+      "weight": 0.6624
+     },
+     {
+      "param": "ParamAngleX",
+      "weight": -0.25
+     },
+     {
+      "signal": "breeze2",
+      "weight": 1
+     }
+    ],
+    "move": [
+     {
+      "param": "ParamAngleX",
+      "weight": -7.752000000000001
+     },
+     {
+      "param": "ParamAngleZ",
+      "weight": -11.4
+     },
+     {
+      "param": "ParamBodyAngleZ",
+      "weight": -5.8368
+     },
+     {
+      "param": "ParamBodyPosX",
+      "weight": -7.125,
+      "clamp": 8
+     },
+     {
+      "signal": "shakeX",
+      "weight": -13.299999999999999
+     }
+    ],
+    "springs": "user",
+    "stiffness": 0.86,
+    "damping": 0.92,
+    "intensity": "none",
+    "tuning": "hair",
+    "outputs": [
+     {
+      "param": "ParamHairBack1",
+      "node": 0
+     },
+     {
+      "param": "ParamHairBack2",
+      "node": 1
+     }
+    ]
+   },
+   {
+    "id": "eye_jelly_x",
+    "nodes": [
+     {
+      "length": 0.55,
+      "reaction": 1.35,
+      "damping": 4.2,
+      "stiffness": 95,
+      "scale": 1
+     }
+    ],
+    "angle": [],
+    "move": [
+     {
+      "param": "ParamEyeBallX",
+      "weight": -17.099999999999998
+     },
+     {
+      "param": "ParamAngleX",
+      "weight": -8.64
+     },
+     {
+      "param": "ParamAngleZ",
+      "weight": -9.719999999999999
+     },
+     {
+      "param": "ParamBodyPosX",
+      "weight": -5,
+      "clamp": 8
+     },
+     {
+      "signal": "shakeX",
+      "weight": -12
+     }
+    ],
+    "springs": "fixed",
+    "stiffness": 1,
+    "damping": 0.85,
+    "intensity": "jelly",
+    "outputs": [
+     {
+      "param": "ParamEyeJellyX",
+      "node": 0
+     }
+    ]
+   },
+   {
+    "id": "eye_jelly_y",
+    "nodes": [
+     {
+      "length": 0.55,
+      "reaction": 1.45,
+      "damping": 4,
+      "stiffness": 98,
+      "scale": 1
+     }
+    ],
+    "angle": [],
+    "move": [
+     {
+      "param": "ParamEyeBallY",
+      "weight": -17.099999999999998
+     },
+     {
+      "param": "ParamAngleY",
+      "weight": 9.719999999999999
+     },
+     {
+      "param": "ParamEyeLOpen",
+      "weight": 6.1875
+     },
+     {
+      "param": "ParamEyeROpen",
+      "weight": 6.1875
+     },
+     {
+      "param": "ParamBodyPosY",
+      "weight": 4.5,
+      "clamp": 8
+     },
+     {
+      "param": "ParamBodyPosZ",
+      "weight": 2.2,
+      "clamp": 8
+     },
+     {
+      "signal": "shakeY",
+      "weight": 12
+     }
+    ],
+    "springs": "fixed",
+    "stiffness": 1,
+    "damping": 0.85,
+    "intensity": "jelly",
+    "outputs": [
+     {
+      "param": "ParamEyeJellyY",
+      "node": 0
+     }
+    ]
+   },
+   {
+    "id": "lash_wiggle",
+    "nodes": [
+     {
+      "length": 0.45,
+      "reaction": 1.5,
+      "damping": 5.8,
+      "stiffness": 120,
+      "scale": 1
+     }
+    ],
+    "angle": [],
+    "move": [
+     {
+      "param": "ParamEyeLOpen",
+      "weight": 7.199999999999999
+     },
+     {
+      "param": "ParamEyeROpen",
+      "weight": 7.199999999999999
+     },
+     {
+      "param": "ParamAngleZ",
+      "weight": -8.639999999999999
+     }
+    ],
+    "springs": "fixed",
+    "stiffness": 1,
+    "damping": 1,
+    "intensity": "jelly",
+    "outputs": [
+     {
+      "param": "ParamLashWiggle",
+      "node": 0
+     }
+    ]
+   },
+   {
+    "id": "skirt",
+    "nodes": [
+     {
+      "length": 1.45,
+      "reaction": 0.95,
+      "damping": 4.3,
+      "stiffness": 32,
+      "scale": 1.05
+     },
+     {
+      "length": 1.85,
+      "reaction": 1.15,
+      "damping": 3.4,
+      "stiffness": 24,
+      "scale": 1.2
+     }
+    ],
+    "angle": [
+     {
+      "param": "ParamBodyAngleZ",
+      "weight": 0.52
+     },
+     {
+      "param": "ParamBodyAngleX",
+      "weight": -0.25
+     },
+     {
+      "signal": "gravityX",
+      "weight": 0.68
+     },
+     {
+      "signal": "breeze2",
+      "weight": 0.65
+     }
+    ],
+    "move": [
+     {
+      "param": "ParamBodyAngleX",
+      "weight": -11.34
+     },
+     {
+      "param": "ParamBodyAngleZ",
+      "weight": -11.879999999999999
+     },
+     {
+      "param": "ParamAngleX",
+      "weight": -4.32
+     },
+     {
+      "param": "ParamBodyPosX",
+      "weight": -9.5,
+      "clamp": 8
+     },
+     {
+      "signal": "shakeX",
+      "weight": -16
+     }
+    ],
+    "springs": "user",
+    "stiffness": 0.738,
+    "damping": 1.08,
+    "intensity": "cloth",
+    "outputs": [
+     {
+      "param": "ParamSkirtSway",
+      "node": 0
+     },
+     {
+      "param": "ParamSkirtSway2",
+      "node": 1
+     }
+    ]
+   }
+  ]
+ },
+ "canvasWidth": 864,
+ "canvasHeight": 1152,
+ "parts": [
+  {
+   "id": "back_hair",
+   "name": "Back Hair",
+   "nameZh": "后发",
+   "group": "hair",
+   "zIndex": 2,
+   "pivot": [
+    432.68,
+    89.0
+   ],
+   "meshCols": 16,
+   "meshRows": 14,
+   "src": "./characters/xiaoman-black-dress/parts/back_hair.png",
+   "bounds": {
+    "x": 288,
+    "y": 42,
+    "w": 294,
+    "h": 375
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "body_inner",
+   "name": "Body & Dress",
+   "nameZh": "身体与长裙",
+   "group": "body",
+   "zIndex": 4,
+   "pivot": [
+    432.68,
+    413.0
+   ],
+   "meshCols": 16,
+   "meshRows": 36,
+   "src": "./characters/xiaoman-black-dress/parts/body_inner.png",
+   "bounds": {
+    "x": 260,
+    "y": 181,
+    "w": 344,
+    "h": 915
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "skirt_pleated",
+   "name": "Skirt",
+   "nameZh": "裙摆",
+   "group": "body",
+   "zIndex": 6,
+   "pivot": [
+    432.68,
+    426.5
+   ],
+   "meshCols": 16,
+   "meshRows": 14,
+   "src": "./characters/xiaoman-black-dress/parts/skirt_pleated.png",
+   "bounds": {
+    "x": 260,
+    "y": 412,
+    "w": 344,
+    "h": 625
+   },
+   "visible": true,
+   "opacity": 1,
+   "role": "cloth_sway"
+  },
+  {
+   "id": "arm_R",
+   "name": "Right Arm",
+   "nameZh": "右臂",
+   "group": "body",
+   "zIndex": 8,
+   "pivot": [
+    354.38,
+    244.25
+   ],
+   "meshCols": 10,
+   "meshRows": 14,
+   "src": "./characters/xiaoman-black-dress/parts/arm_R.png",
+   "bounds": {
+    "x": 317,
+    "y": 227,
+    "w": 63,
+    "h": 379
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "arm_L",
+   "name": "Left Arm",
+   "nameZh": "左臂",
+   "group": "body",
+   "zIndex": 9,
+   "pivot": [
+    510.98,
+    244.25
+   ],
+   "meshCols": 10,
+   "meshRows": 14,
+   "src": "./characters/xiaoman-black-dress/parts/arm_L.png",
+   "bounds": {
+    "x": 487,
+    "y": 227,
+    "w": 63,
+    "h": 379
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "face_base",
+   "name": "Face Base",
+   "nameZh": "脸部底图",
+   "group": "head",
+   "zIndex": 11,
+   "pivot": [
+    432.68,
+    186.2
+   ],
+   "meshCols": 14,
+   "meshRows": 14,
+   "src": "./characters/xiaoman-black-dress/parts/face_base.png",
+   "bounds": {
+    "x": 381,
+    "y": 89,
+    "w": 104,
+    "h": 120
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "nose",
+   "name": "Nose",
+   "nameZh": "鼻子",
+   "group": "face",
+   "zIndex": 12,
+   "pivot": [
+    432.68,
+    153.8
+   ],
+   "meshCols": 2,
+   "meshRows": 2,
+   "src": "./characters/xiaoman-black-dress/parts/nose.png",
+   "bounds": {
+    "x": 426,
+    "y": 143,
+    "w": 15,
+    "h": 23
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_sclera",
+   "name": "R Sclera",
+   "nameZh": "眼白",
+   "group": "face",
+   "zIndex": 13,
+   "pivot": [
+    404.33,
+    140.3
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./characters/xiaoman-black-dress/parts/eye_R_sclera.png",
+   "bounds": {
+    "x": 398,
+    "y": 131,
+    "w": 26,
+    "h": 20
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_iris",
+   "name": "R Iris",
+   "nameZh": "虹膜",
+   "group": "face",
+   "zIndex": 14,
+   "pivot": [
+    404.33,
+    140.3
+   ],
+   "meshCols": 6,
+   "meshRows": 6,
+   "src": "./characters/xiaoman-black-dress/parts/eye_R_iris.png",
+   "bounds": {
+    "x": 396,
+    "y": 132,
+    "w": 18,
+    "h": 18
+   },
+   "visible": true,
+   "opacity": 1,
+   "clipBy": "eye_R_sclera"
+  },
+  {
+   "id": "eye_R_lashes_upper",
+   "name": "R Upper Lashes",
+   "nameZh": "上睫毛",
+   "group": "face",
+   "zIndex": 15,
+   "pivot": [
+    404.33,
+    140.3
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./characters/xiaoman-black-dress/parts/eye_R_lashes_upper.png",
+   "bounds": {
+    "x": 387,
+    "y": 131,
+    "w": 35,
+    "h": 11
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_lashes_lower",
+   "name": "R Lower Lashes",
+   "nameZh": "下睫毛",
+   "group": "face",
+   "zIndex": 16,
+   "pivot": [
+    404.33,
+    140.3
+   ],
+   "meshCols": 6,
+   "meshRows": 2,
+   "src": "./characters/xiaoman-black-dress/parts/eye_R_lashes_lower.png",
+   "bounds": {
+    "x": 389,
+    "y": 144,
+    "w": 9,
+    "h": 4
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_closed",
+   "name": "R Closed Eye",
+   "nameZh": "闭眼",
+   "group": "face",
+   "zIndex": 17,
+   "pivot": [
+    404.33,
+    140.3
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./characters/xiaoman-black-dress/parts/eye_R_closed.png",
+   "bounds": {
+    "x": 389,
+    "y": 143,
+    "w": 31,
+    "h": 9
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_L_sclera",
+   "name": "L Sclera",
+   "nameZh": "眼白",
+   "group": "face",
+   "zIndex": 21,
+   "pivot": [
+    459.68,
+    140.3
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./characters/xiaoman-black-dress/parts/eye_L_sclera.png",
+   "bounds": {
+    "x": 442,
+    "y": 135,
+    "w": 26,
+    "h": 16
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_L_iris",
+   "name": "L Iris",
+   "nameZh": "虹膜",
+   "group": "face",
+   "zIndex": 22,
+   "pivot": [
+    459.68,
+    140.3
+   ],
+   "meshCols": 6,
+   "meshRows": 6,
+   "src": "./characters/xiaoman-black-dress/parts/eye_L_iris.png",
+   "bounds": {
+    "x": 452,
+    "y": 132,
+    "w": 18,
+    "h": 18
+   },
+   "visible": true,
+   "opacity": 1,
+   "clipBy": "eye_L_sclera"
+  },
+  {
+   "id": "eye_L_lashes_upper",
+   "name": "L Upper Lashes",
+   "nameZh": "上睫毛",
+   "group": "face",
+   "zIndex": 23,
+   "pivot": [
+    459.68,
+    140.3
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./characters/xiaoman-black-dress/parts/eye_L_lashes_upper.png",
+   "bounds": {
+    "x": 445,
+    "y": 131,
+    "w": 34,
+    "h": 11
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_L_lashes_lower",
+   "name": "L Lower Lashes",
+   "nameZh": "下睫毛",
+   "group": "face",
+   "zIndex": 24,
+   "pivot": [
+    459.68,
+    140.3
+   ],
+   "meshCols": 6,
+   "meshRows": 2,
+   "src": "./characters/xiaoman-black-dress/parts/eye_L_lashes_lower.png",
+   "bounds": {
+    "x": 466,
+    "y": 144,
+    "w": 9,
+    "h": 5
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_L_closed",
+   "name": "L Closed Eye",
+   "nameZh": "闭眼",
+   "group": "face",
+   "zIndex": 25,
+   "pivot": [
+    459.68,
+    140.3
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./characters/xiaoman-black-dress/parts/eye_L_closed.png",
+   "bounds": {
+    "x": 445,
+    "y": 143,
+    "w": 31,
+    "h": 9
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_cavity",
+   "name": "Mouth Cavity",
+   "nameZh": "口腔",
+   "group": "face",
+   "zIndex": 29,
+   "pivot": [
+    432.68,
+    171.35
+   ],
+   "meshCols": 8,
+   "meshRows": 6,
+   "src": "./characters/xiaoman-black-dress/parts/mouth_cavity.png",
+   "bounds": {
+    "x": 418,
+    "y": 162,
+    "w": 31,
+    "h": 23
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_tongue",
+   "name": "Tongue",
+   "nameZh": "舌头",
+   "group": "face",
+   "zIndex": 30,
+   "pivot": [
+    432.68,
+    171.35
+   ],
+   "meshCols": 6,
+   "meshRows": 4,
+   "src": "./characters/xiaoman-black-dress/parts/mouth_tongue.png",
+   "bounds": {
+    "x": 423,
+    "y": 173,
+    "w": 20,
+    "h": 14
+   },
+   "visible": true,
+   "opacity": 1,
+   "clipBy": "mouth_cavity"
+  },
+  {
+   "id": "mouth_teeth",
+   "name": "Teeth",
+   "nameZh": "牙齿",
+   "group": "face",
+   "zIndex": 31,
+   "pivot": [
+    432.68,
+    171.35
+   ],
+   "meshCols": 6,
+   "meshRows": 2,
+   "src": "./characters/xiaoman-black-dress/parts/mouth_teeth.png",
+   "bounds": {
+    "x": 422,
+    "y": 162,
+    "w": 23,
+    "h": 8
+   },
+   "visible": true,
+   "opacity": 1,
+   "clipBy": "mouth_cavity"
+  },
+  {
+   "id": "mouth_lip_open",
+   "name": "Open Lips",
+   "nameZh": "张嘴唇线",
+   "group": "face",
+   "zIndex": 32,
+   "pivot": [
+    432.68,
+    171.35
+   ],
+   "meshCols": 8,
+   "meshRows": 6,
+   "src": "./characters/xiaoman-black-dress/parts/mouth_lip_open.png",
+   "bounds": {
+    "x": 416,
+    "y": 161,
+    "w": 34,
+    "h": 26
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_pout",
+   "name": "Pout",
+   "nameZh": "嘟嘴",
+   "group": "face",
+   "zIndex": 33,
+   "pivot": [
+    432.68,
+    171.35
+   ],
+   "meshCols": 6,
+   "meshRows": 6,
+   "src": "./characters/xiaoman-black-dress/parts/mouth_pout.png",
+   "bounds": {
+    "x": 425,
+    "y": 165,
+    "w": 18,
+    "h": 15
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_closed",
+   "name": "Closed Mouth",
+   "nameZh": "闭嘴微笑",
+   "group": "face",
+   "zIndex": 34,
+   "pivot": [
+    432.68,
+    171.35
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./characters/xiaoman-black-dress/parts/mouth_closed.png",
+   "bounds": {
+    "x": 415,
+    "y": 163,
+    "w": 36,
+    "h": 18
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "brow_R",
+   "name": "R Brow",
+   "nameZh": "眉毛",
+   "group": "face",
+   "zIndex": 35,
+   "pivot": [
+    404.33,
+    124.1
+   ],
+   "meshCols": 8,
+   "meshRows": 2,
+   "src": "./characters/xiaoman-black-dress/parts/brow_R.png",
+   "bounds": {
+    "x": 384,
+    "y": 117,
+    "w": 42,
+    "h": 16
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "brow_L",
+   "name": "L Brow",
+   "nameZh": "眉毛",
+   "group": "face",
+   "zIndex": 36,
+   "pivot": [
+    459.68,
+    124.1
+   ],
+   "meshCols": 8,
+   "meshRows": 2,
+   "src": "./characters/xiaoman-black-dress/parts/brow_L.png",
+   "bounds": {
+    "x": 441,
+    "y": 117,
+    "w": 40,
+    "h": 16
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "hair_side_R",
+   "name": "Right Side Hair",
+   "nameZh": "右侧发",
+   "group": "hair",
+   "zIndex": 37,
+   "pivot": [
+    354.38,
+    102.5
+   ],
+   "meshCols": 10,
+   "meshRows": 14,
+   "src": "./characters/xiaoman-black-dress/parts/hair_side_R.png",
+   "bounds": {
+    "x": 291,
+    "y": 82,
+    "w": 104,
+    "h": 284
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "hair_side_L",
+   "name": "Left Side Hair",
+   "nameZh": "左侧发",
+   "group": "hair",
+   "zIndex": 38,
+   "pivot": [
+    510.98,
+    102.5
+   ],
+   "meshCols": 10,
+   "meshRows": 14,
+   "src": "./characters/xiaoman-black-dress/parts/hair_side_L.png",
+   "bounds": {
+    "x": 473,
+    "y": 82,
+    "w": 107,
+    "h": 292
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "hair_bangs",
+   "name": "Bangs",
+   "nameZh": "刘海",
+   "group": "hair",
+   "zIndex": 39,
+   "pivot": [
+    432.68,
+    68.75
+   ],
+   "meshCols": 14,
+   "meshRows": 12,
+   "src": "./characters/xiaoman-black-dress/parts/hair_bangs.png",
+   "bounds": {
+    "x": 371,
+    "y": 43,
+    "w": 130,
+    "h": 92
+   },
+   "visible": true,
+   "opacity": 1
+  }
+ ]
+}
